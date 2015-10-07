@@ -10,9 +10,8 @@ Make sure that you have git installed first:
 
     sudo apt-get --yes --force-yes install git
 
-
 Clone the ProaSense Storage GitHub repository:
-git clone https://github.com/SINTEF-9012/proasense-storage
+    git clone https://github.com/SINTEF-9012/proasense-storage
 
 ### 2. Install 3rd party components required by the ProaSense Storage
 Make the provided installation scripts executable:
