@@ -1,1 +1,25 @@
-The ProaSense Storage component represent the scalable storage that is responsible for the storage capability of the ProaSense platform. The storage component must be able to 1) scale and absorb large amounts of time series sensor data, 2) store semantically enriched data and events produced by the ProaSense system and 3) provide responsive storage/query capabilities to the analytics components, including batch processing.
+## Prerequisites
+### Server
+•	64-bit Linux-based OS (e.g., Ubuntu 14.04. (recommended), minimum Kernel version 3.x)
+### User Clients
+•	Modern Web Browser (e.g., Chrome (recommended), Firefox)
+
+## Installation
+### 1. Download the ProaSense Storage GitHub repository
+Make sure that you have git installed first:
+sudo apt-get --yes --force-yes install git
+
+Clone the ProaSense Storage GitHub repository:
+git clone https://github.com/SINTEF-9012/proasense-storage
+
+### 2. Install 3rd party components required by the ProaSense Storage
+Make the provided installation scripts executable:
+cd proasense-storage/installation-scripts
+sudo chmod a+x *.sh
+
+Install 3rd party components:
+./install-external-components.sh
+
+Configure 3rd party components:
+./config-external-components.sh
+
