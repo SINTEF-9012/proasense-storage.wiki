@@ -36,6 +36,7 @@ Edit the file server.properties and set the following properties:
 * zookeeper.connect
 * kafka.bootstrap.servers 
 
+
     cd ..
     nano storage-writer/src/main/resources/server.properties
 
