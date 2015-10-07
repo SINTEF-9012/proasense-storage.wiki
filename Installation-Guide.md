@@ -29,3 +29,30 @@ Configure 3rd party components:
 
     ./config-external-components.sh
 
+### 3. Configure and build the ProaSense Storage services
+#### 3.1 Configure the ProaSense Storage Writer Service
+
+Edit the file server.properties and set the following properties:
+* zookeeper.connect
+* kafka.bootstrap.servers 
+
+    cd ..
+    nano storage-writer/src/main/resources/server.properties
+
+#### 3.2 Configure the ProaSense Storage Reader Service
+Edit the file server.properties and set the following properties:
+•	zookeeper.connect
+•	kafka.bootstrap.servers
+nano storage-reader/src/main/resources/server.properties
+
+3.3 Build the ProaSense Storage components
+mvn clean install
+
+4. Run the ProaSense Storage components
+4.2 Run the ProaSense Storage Writer Service
+cd storage-writer
+nohup mvn exec:java
+
+4.3 Run the ProaSense Storage Reader Service
+cd storage-reader
+mvn tomcat7:deploy
