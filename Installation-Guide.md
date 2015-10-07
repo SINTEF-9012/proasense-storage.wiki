@@ -7,9 +7,9 @@
 ## Installation
 ### 1. Download the ProaSense Storage GitHub repository
 Make sure that you have git installed first:
-'''
-sudo apt-get --yes --force-yes install git
-'''
+
+    sudo apt-get --yes --force-yes install git
+
 
 Clone the ProaSense Storage GitHub repository:
 git clone https://github.com/SINTEF-9012/proasense-storage
