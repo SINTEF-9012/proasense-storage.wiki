@@ -16,12 +16,15 @@ Clone the ProaSense Storage GitHub repository:
 
 ### 2. Install 3rd party components required by the ProaSense Storage
 Make the provided installation scripts executable:
-cd proasense-storage/installation-scripts
-sudo chmod a+x *.sh
+
+    cd proasense-storage/installation-scripts
+    sudo chmod a+x *.sh
 
 Install 3rd party components:
-./install-external-components.sh
+
+    ./install-external-components.sh
 
 Configure 3rd party components:
-./config-external-components.sh
+
+    ./config-external-components.sh
 
