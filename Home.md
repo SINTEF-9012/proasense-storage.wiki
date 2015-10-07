@@ -1,1 +1,1 @@
-Welcome to the proasense-storage wiki!
+The ProaSense Storage component represent the scalable storage that is responsible for the storage capability of the ProaSense platform. The storage component must be able to 1) scale and absorb large amounts of time series sensor data, 2) store semantically enriched data and events produced by the ProaSense system and 3) provide responsive storage/query capabilities to the analytics components, including batch processing.
