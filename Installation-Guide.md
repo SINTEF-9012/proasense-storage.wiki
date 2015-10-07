@@ -1,8 +1,8 @@
 ## Prerequisites
 ### Server
-•	64-bit Linux-based OS (e.g., Ubuntu 14.04. (recommended), minimum Kernel version 3.x)
+* 64-bit Linux-based OS (e.g., Ubuntu 14.04. (recommended), minimum Kernel version 3.x)
 ### User Clients
-•	Modern Web Browser (e.g., Chrome (recommended), Firefox)
+* Modern Web Browser (e.g., Chrome (recommended), Firefox)
 
 ## Installation
 ### 1. Download the ProaSense Storage GitHub repository
