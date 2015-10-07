@@ -1,4 +1,4 @@
-# Storage Reader Service
+## Storage Reader Service
 
 The Storage Reader Service supports a request/response interaction though a REST API. Specific REST methods can be designed for easy access to specific data resources required by the ProaSense system components. For the 1st release of the reader service we have defined a simple API for the standard queries described above.
 To use the API you invoke an HTTP GET method on the Web resource 
