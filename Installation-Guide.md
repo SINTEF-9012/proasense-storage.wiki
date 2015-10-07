@@ -32,13 +32,14 @@ Configure 3rd party components:
 ### 3. Configure and build the ProaSense Storage services
 #### 3.1 Configure the ProaSense Storage Writer Service
 
-Edit the file server.properties and set the following properties:
-* zookeeper.connect
-* kafka.bootstrap.servers 
-
+Edit the file server.properties:
 
     cd ..
     nano storage-writer/src/main/resources/server.properties
+
+Set the following properties:
+* zookeeper.connect
+* kafka.bootstrap.servers 
 
 #### 3.2 Configure the ProaSense Storage Reader Service
 Edit the file server.properties and set the following properties:
